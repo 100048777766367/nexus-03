@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Festival: The",
-        "Visiline",
         "Visiline Jepkesho",
         "She",
         "the marathon",
@@ -99,10 +97,11 @@
         "Sport",
         "Sport stacking,",
         "Alexandros",
-        "Alexandros Papanastasiou"
+        "Alexandros Papanastasiou",
+        "Lung",
+        "lung counter"
     ],
     "edges": [
-        "Waccasassa --[bay]--> Preserve State",
         "Km2) --[salt]--> marsh that",
         "Bárbara --[channel:]--> Bárbara Channel",
         "Livezile, --[mehedinți:]--> Livezile commune",
@@ -251,6 +250,7 @@
         "Hollywood --[pictures:]--> Hollywood Pictures",
         "Fernandinho --[(footballer,]--> born May",
         "Sport --[stacking:]--> Sport stacking,",
-        "Alexandros --[papanastasiou:]--> Alexandros Papanastasiou"
+        "Alexandros --[papanastasiou:]--> Alexandros Papanastasiou",
+        "Lung --[counter:]--> lung counter"
     ]
 }
