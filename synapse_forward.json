@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 190,
+        "generation_epoch": 191,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "882f0cb07a0f7a5ddd4cfede05e312c057529178ce0b0117818344040336ddb9f3c107f2264b9f207d745996608319f684f848469f1b13f1ba78ba96e0007892"
+        "prev_cid": "ce015c8d11860f44c39aafed0759920708175adf8b7170bdd46952ca7add9e1d14a0552ac48fbe549e605ee73e4ab016350c8994c2a263ee0a8508b9b76923a5"
     },
-    "generation_epoch": 190,
-    "timestamp": 1795915604,
-    "decision": 0.5961,
+    "generation_epoch": 191,
+    "timestamp": 1795959472,
+    "decision": 0.603,
     "command_pulse": [
-        0.5961,
-        0.4039
+        0.603,
+        0.397
     ],
     "features": [
-        0.5961,
-        0.4039
+        0.603,
+        0.397
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8942,
+            "sensitivity": 0.9045,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5961,
-                0.4039
+                0.603,
+                0.397
             ],
-            "intensity": 0.1922
+            "intensity": 0.206
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0961
+            "bias_shift": 0.103
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "ce015c8d11860f44c39aafed0759920708175adf8b7170bdd46952ca7add9e1d14a0552ac48fbe549e605ee73e4ab016350c8994c2a263ee0a8508b9b76923a5"
+    "quantum_cid": "8df85a9dd52e58acf619c8c08e515aec58ac2e43dcf5decbcc82e89a38f78e601401414e4a063efb91a439f30999fc0db546ded5fa8b7e96d9283df815e9f8f7"
 }

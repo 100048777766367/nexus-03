@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Al-thawriyyun",
-        "The Al-Thawriyyun",
         "Prioritet",
         "Arena: Prioritet",
         "Jeddah",
@@ -99,10 +97,11 @@
         "lung counter",
         "Finta:",
         "[1994] SCR",
-        "found that"
+        "found that",
+        "Setpoint",
+        "system): cybernetics"
     ],
     "edges": [
-        "Livezile, --[mehedinți:]--> Livezile commune",
         "Has --[1,424]--> inhabitants 2021",
         "Raf --[wing:]--> Royal Air",
         "High-floor: --[high-floor]--> describes the",
@@ -251,6 +250,7 @@
         "Alexandros --[papanastasiou:]--> Alexandros Papanastasiou",
         "Lung --[counter:]--> lung counter",
         "Finta: --[finta,]--> [1994] SCR",
-        "The --[court]--> found that"
+        "The --[court]--> found that",
+        "Setpoint --[(control]--> system): cybernetics"
     ]
 }
