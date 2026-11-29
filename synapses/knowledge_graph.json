@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Visiline Jepkesho",
-        "She",
-        "the marathon",
         "Al-thawriyyun",
         "The Al-Thawriyyun",
         "Prioritet",
@@ -99,11 +96,12 @@
         "Alexandros",
         "Alexandros Papanastasiou",
         "Lung",
-        "lung counter"
+        "lung counter",
+        "Finta:",
+        "[1994] SCR",
+        "found that"
     ],
     "edges": [
-        "Km2) --[salt]--> marsh that",
-        "Bárbara --[channel:]--> Bárbara Channel",
         "Livezile, --[mehedinți:]--> Livezile commune",
         "Has --[1,424]--> inhabitants 2021",
         "Raf --[wing:]--> Royal Air",
@@ -251,6 +249,8 @@
         "Fernandinho --[(footballer,]--> born May",
         "Sport --[stacking:]--> Sport stacking,",
         "Alexandros --[papanastasiou:]--> Alexandros Papanastasiou",
-        "Lung --[counter:]--> lung counter"
+        "Lung --[counter:]--> lung counter",
+        "Finta: --[finta,]--> [1994] SCR",
+        "The --[court]--> found that"
     ]
 }
