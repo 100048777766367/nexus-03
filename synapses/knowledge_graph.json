@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Jeddah",
-        "round: The",
-        "Viviane",
-        "Viviane Reding",
         "Janney",
         "Park: Eli",
         "Sensorimotor",
@@ -99,11 +95,13 @@
         "Setpoint",
         "system): cybernetics",
         "Jarry",
-        "Jarry Park"
+        "Jarry Park",
+        "Hms",
+        "(1851): HMS",
+        "She",
+        "ordered April"
     ],
     "edges": [
-        "Raf --[wing:]--> Royal Air",
-        "High-floor: --[high-floor]--> describes the",
         "Life --[riley]--> (play): Life",
         "Was --[first]--> performed the",
         "Momo --[mirage:]--> The Momo",
@@ -251,6 +249,8 @@
         "Finta: --[finta,]--> [1994] SCR",
         "The --[court]--> found that",
         "Setpoint --[(control]--> system): cybernetics",
-        "Jarry --[park:]--> Jarry Park"
+        "Jarry --[park:]--> Jarry Park",
+        "Hms --[miranda]--> (1851): HMS",
+        "She --[was]--> ordered April"
     ]
 }
