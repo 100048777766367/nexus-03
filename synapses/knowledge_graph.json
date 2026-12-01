@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sensorimotor studio",
-        "Rowan",
         "was American",
         "Representative",
         "Illinois from",
@@ -99,10 +97,11 @@
         "ordered April",
         "Rally",
         "Democracy and",
-        "the rul"
+        "the rul",
+        "July",
+        "The following"
     ],
     "edges": [
-        "Momo --[mirage:]--> The Momo",
         "Several --[prototypes]--> were completed",
         "Debar: --[debar]--> city the",
         "Mark --[brnovich:]--> Mark Brnovich",
@@ -251,6 +250,7 @@
         "Hms --[miranda]--> (1851): HMS",
         "She --[was]--> ordered April",
         "Rally --[for]--> Democracy and",
-        "Was --[established]--> the rul"
+        "Was --[established]--> the rul",
+        "July --[1916:]--> The following"
     ]
 }
