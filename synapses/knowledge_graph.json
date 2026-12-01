@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Janney",
-        "Park: Eli",
-        "Sensorimotor",
         "Sensorimotor studio",
         "Rowan",
         "was American",
@@ -99,11 +96,12 @@
         "Hms",
         "(1851): HMS",
         "She",
-        "ordered April"
+        "ordered April",
+        "Rally",
+        "Democracy and",
+        "the rul"
     ],
     "edges": [
-        "Life --[riley]--> (play): Life",
-        "Was --[first]--> performed the",
         "Momo --[mirage:]--> The Momo",
         "Several --[prototypes]--> were completed",
         "Debar: --[debar]--> city the",
@@ -251,6 +249,8 @@
         "Setpoint --[(control]--> system): cybernetics",
         "Jarry --[park:]--> Jarry Park",
         "Hms --[miranda]--> (1851): HMS",
-        "She --[was]--> ordered April"
+        "She --[was]--> ordered April",
+        "Rally --[for]--> Democracy and",
+        "Was --[established]--> the rul"
     ]
 }
