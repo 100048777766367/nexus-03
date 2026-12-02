@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 195,
+        "generation_epoch": 196,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "fb478f3ef136e91b55ee2faa5cc3b9be0e8bb7e7aa07e01191dffdb9b92fc8adabd5021b8037a9c408c7ac983c3aeb6d6815119673286fc14af5f1644b2142bd"
+        "prev_cid": "5405937cd9555003d72b437215bfb168dcd4e17c386874894bc8b3e949c5bc0dcccb560f72bca4cba61a54df76108e921acaa2c7633bc64c538f3423dc2afb8e"
     },
-    "generation_epoch": 195,
-    "timestamp": 1796165726,
-    "decision": 0.597,
+    "generation_epoch": 196,
+    "timestamp": 1796247998,
+    "decision": 0.5822,
     "command_pulse": [
-        0.597,
-        0.403
+        0.5822,
+        0.4178
     ],
     "features": [
-        0.597,
-        0.403
+        0.5822,
+        0.4178
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8955,
+            "sensitivity": 0.8733,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.597,
-                0.403
+                0.5822,
+                0.4178
             ],
-            "intensity": 0.194
+            "intensity": 0.1644
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.097
+            "bias_shift": 0.0822
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "5405937cd9555003d72b437215bfb168dcd4e17c386874894bc8b3e949c5bc0dcccb560f72bca4cba61a54df76108e921acaa2c7633bc64c538f3423dc2afb8e"
+    "quantum_cid": "b8934328993ce9e8895ea61da3cd21827f1aa377ea8fe89717573db41f4882a39428223fa63cfc5142e2b55bdf453f06dc20451489b7819ade92888165fdad82"
 }

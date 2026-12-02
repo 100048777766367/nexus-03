@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "was American",
-        "Representative",
-        "Illinois from",
         "Acapulco",
         "(clothing brand):",
         "Tombac:",
@@ -99,11 +96,12 @@
         "Democracy and",
         "the rul",
         "July",
-        "The following"
+        "The following",
+        "Sleepy",
+        "Wyoming: Sleepy",
+        "was 1,308"
     ],
     "edges": [
-        "Several --[prototypes]--> were completed",
-        "Debar: --[debar]--> city the",
         "Mark --[brnovich:]--> Mark Brnovich",
         "Key --[peele:]--> Key Peele",
         "Was --[created]--> Keegan-Michael",
@@ -251,6 +249,8 @@
         "She --[was]--> ordered April",
         "Rally --[for]--> Democracy and",
         "Was --[established]--> the rul",
-        "July --[1916:]--> The following"
+        "July --[1916:]--> The following",
+        "Sleepy --[hollow,]--> Wyoming: Sleepy",
+        "The --[population]--> was 1,308"
     ]
 }
