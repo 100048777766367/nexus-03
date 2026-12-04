@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Historical",
-        "generally treat",
-        "Descent",
-        "film): Descent",
         "issues relating",
         "Marsilea",
         "Marsilea minuta,",
@@ -99,11 +95,13 @@
         "Gianmarco",
         "Gianmarco Lucchesi",
         "Scott",
-        "Scott Ryan"
+        "Scott Ryan",
+        "Johannes",
+        "Johannes Martin",
+        "Strongly",
+        "Kristian Zahrtmann,"
     ],
     "edges": [
-        "Was --[created]--> Keegan-Michael",
-        "Elsworth --[snowden]--> House: The",
         "The --[house]--> was built",
         "Worklight: --[theater,]--> worklight high-intensity",
         "Arthur --[kill]--> Vertical Lift",
@@ -251,6 +249,8 @@
         "Sleepy --[hollow,]--> Wyoming: Sleepy",
         "The --[population]--> was 1,308",
         "Gianmarco --[lucchesi:]--> Gianmarco Lucchesi",
-        "Scott --[sealy:]--> Scott Ryan"
+        "Scott --[sealy:]--> Scott Ryan",
+        "Johannes --[wilhjelm:]--> Johannes Martin",
+        "Strongly --[influenced]--> Kristian Zahrtmann,"
     ]
 }
