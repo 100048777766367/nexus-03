@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Acapulco",
-        "(clothing brand):",
         "Tombac:",
         "also spelled",
         "Historical",
@@ -99,10 +97,11 @@
         "The following",
         "Sleepy",
         "Wyoming: Sleepy",
-        "was 1,308"
+        "was 1,308",
+        "Gianmarco",
+        "Gianmarco Lucchesi"
     ],
     "edges": [
-        "Mark --[brnovich:]--> Mark Brnovich",
         "Key --[peele:]--> Key Peele",
         "Was --[created]--> Keegan-Michael",
         "Elsworth --[snowden]--> House: The",
@@ -251,6 +250,7 @@
         "Was --[established]--> the rul",
         "July --[1916:]--> The following",
         "Sleepy --[hollow,]--> Wyoming: Sleepy",
-        "The --[population]--> was 1,308"
+        "The --[population]--> was 1,308",
+        "Gianmarco --[lucchesi:]--> Gianmarco Lucchesi"
     ]
 }
