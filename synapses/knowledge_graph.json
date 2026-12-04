@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Tombac:",
-        "also spelled",
         "Historical",
         "generally treat",
         "Descent",
@@ -99,10 +97,11 @@
         "Wyoming: Sleepy",
         "was 1,308",
         "Gianmarco",
-        "Gianmarco Lucchesi"
+        "Gianmarco Lucchesi",
+        "Scott",
+        "Scott Ryan"
     ],
     "edges": [
-        "Key --[peele:]--> Key Peele",
         "Was --[created]--> Keegan-Michael",
         "Elsworth --[snowden]--> House: The",
         "The --[house]--> was built",
@@ -251,6 +250,7 @@
         "July --[1916:]--> The following",
         "Sleepy --[hollow,]--> Wyoming: Sleepy",
         "The --[population]--> was 1,308",
-        "Gianmarco --[lucchesi:]--> Gianmarco Lucchesi"
+        "Gianmarco --[lucchesi:]--> Gianmarco Lucchesi",
+        "Scott --[sealy:]--> Scott Ryan"
     ]
 }
