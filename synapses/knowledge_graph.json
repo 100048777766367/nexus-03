@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "issues relating",
         "Marsilea",
         "Marsilea minuta,",
         "Plumas",
@@ -99,10 +98,10 @@
         "Johannes",
         "Johannes Martin",
         "Strongly",
-        "Kristian Zahrtmann,"
+        "Kristian Zahrtmann,",
+        "Brothers: The"
     ],
     "edges": [
-        "The --[house]--> was built",
         "Worklight: --[theater,]--> worklight high-intensity",
         "Arthur --[kill]--> Vertical Lift",
         "Law --[society]--> British Columbia",
@@ -251,6 +250,7 @@
         "Gianmarco --[lucchesi:]--> Gianmarco Lucchesi",
         "Scott --[sealy:]--> Scott Ryan",
         "Johannes --[wilhjelm:]--> Johannes Martin",
-        "Strongly --[influenced]--> Kristian Zahrtmann,"
+        "Strongly --[influenced]--> Kristian Zahrtmann,",
+        "The --[waco]--> Brothers: The"
     ]
 }
