@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Marsilea",
-        "Marsilea minuta,",
         "Plumas",
         "California: Plumas",
         "Neville",
@@ -99,10 +97,11 @@
         "Johannes Martin",
         "Strongly",
         "Kristian Zahrtmann,",
-        "Brothers: The"
+        "Brothers: The",
+        "Gorodovikovsk:",
+        "town and"
     ],
     "edges": [
-        "Worklight: --[theater,]--> worklight high-intensity",
         "Arthur --[kill]--> Vertical Lift",
         "Law --[society]--> British Columbia",
         "113, --[2001]--> SCC leading",
@@ -251,6 +250,7 @@
         "Scott --[sealy:]--> Scott Ryan",
         "Johannes --[wilhjelm:]--> Johannes Martin",
         "Strongly --[influenced]--> Kristian Zahrtmann,",
-        "The --[waco]--> Brothers: The"
+        "The --[waco]--> Brothers: The",
+        "Gorodovikovsk: --[gorodovikovsk]--> town and"
     ]
 }
