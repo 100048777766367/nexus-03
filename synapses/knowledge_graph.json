@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Plumas",
-        "California: Plumas",
         "Neville",
         "Edward Neville",
         "Kidskin:",
@@ -99,10 +97,11 @@
         "Kristian Zahrtmann,",
         "Brothers: The",
         "Gorodovikovsk:",
-        "town and"
+        "town and",
+        "Watamou",
+        "Watamou Lamien"
     ],
     "edges": [
-        "Arthur --[kill]--> Vertical Lift",
         "Law --[society]--> British Columbia",
         "113, --[2001]--> SCC leading",
         "Armor --[alley:]--> Armor Alley",
@@ -251,6 +250,7 @@
         "Johannes --[wilhjelm:]--> Johannes Martin",
         "Strongly --[influenced]--> Kristian Zahrtmann,",
         "The --[waco]--> Brothers: The",
-        "Gorodovikovsk: --[gorodovikovsk]--> town and"
+        "Gorodovikovsk: --[gorodovikovsk]--> town and",
+        "Watamou --[lamien:]--> Watamou Lamien"
     ]
 }
