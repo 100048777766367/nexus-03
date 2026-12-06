@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Kidskin:",
-        "kid leather",
-        "Widely",
-        "for othe",
         "Witzell:",
         "James Witzell,",
         "Served",
@@ -99,11 +95,13 @@
         "Watamou",
         "Watamou Lamien",
         "Sacramento",
-        "The Sacramento"
+        "The Sacramento",
+        "Jed",
+        "The Jed",
+        "Flows",
+        "Pacific Ocean"
     ],
     "edges": [
-        "113, --[2001]--> SCC leading",
-        "Armor --[alley:]--> Armor Alley",
         "Syria–russia --[memorandum]--> military bases:",
         "Was --[british]--> two-seat pusher",
         "Armed --[with]--> single",
@@ -251,6 +249,8 @@
         "The --[waco]--> Brothers: The",
         "Gorodovikovsk: --[gorodovikovsk]--> town and",
         "Watamou --[lamien:]--> Watamou Lamien",
-        "Sacramento --[geckos:]--> The Sacramento"
+        "Sacramento --[geckos:]--> The Sacramento",
+        "Jed --[river:]--> The Jed",
+        "Flows --[the]--> Pacific Ocean"
     ]
 }
