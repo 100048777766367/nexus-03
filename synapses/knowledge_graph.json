@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Witzell:",
-        "James Witzell,",
-        "Served",
-        "Legislative Assembly",
         "Amaral",
         "Amaral Ferrador",
         "7,085 area",
@@ -99,11 +95,13 @@
         "Jed",
         "The Jed",
         "Flows",
-        "Pacific Ocean"
+        "Pacific Ocean",
+        "English",
+        "English prepositions",
+        "That",
+        "the head"
     ],
     "edges": [
-        "Syria–russia --[memorandum]--> military bases:",
-        "Was --[british]--> two-seat pusher",
         "Armed --[with]--> single",
         "Nexus-03: --[trí]--> tuệ lai",
         "Miyapur: --[miyapur,]--> neighbourhood the",
@@ -251,6 +249,8 @@
         "Watamou --[lamien:]--> Watamou Lamien",
         "Sacramento --[geckos:]--> The Sacramento",
         "Jed --[river:]--> The Jed",
-        "Flows --[the]--> Pacific Ocean"
+        "Flows --[the]--> Pacific Ocean",
+        "English --[prepositions:]--> English prepositions",
+        "That --[function]--> the head"
     ]
 }
