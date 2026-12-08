@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Amaral",
-        "Amaral Ferrador",
-        "7,085 area",
-        "Earth-leakage",
         "breaker: earth-leakage",
         "György",
         "Golomán",
@@ -99,11 +95,13 @@
         "English",
         "English prepositions",
         "That",
-        "the head"
+        "the head",
+        "Samuel",
+        "Samuel Loch",
+        "Dual",
+        "and two"
     ],
     "edges": [
-        "Armed --[with]--> single",
-        "Nexus-03: --[trí]--> tuệ lai",
         "Miyapur: --[miyapur,]--> neighbourhood the",
         "Huon --[peninsula:]--> Huon Peninsula",
         "Discovery --[land]--> Company: The",
@@ -251,6 +249,8 @@
         "Jed --[river:]--> The Jed",
         "Flows --[the]--> Pacific Ocean",
         "English --[prepositions:]--> English prepositions",
-        "That --[function]--> the head"
+        "That --[function]--> the head",
+        "Samuel --[loch:]--> Samuel Loch",
+        "Dual --[olympian]--> and two"
     ]
 }

@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 205,
+        "generation_epoch": 206,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "dd3034c20bd1e89ec1ec65233d9c07c9d8bf037cec9f1bd7e3afef5c3a78b03c6c6898a8b41293516619ac028cd8fd21951a252927a8d5122d636eb80cf5d5dd"
+        "prev_cid": "cf585c3b1731e0d81ce01871474a43280f8892a017dbb3da4ce18e226ba8f5e6535108d72ad34d712d77a245d0762c4bf280d71c695d2c06ee4669dfe5d22319"
     },
-    "generation_epoch": 205,
-    "timestamp": 1796632844,
-    "decision": 0.6235,
+    "generation_epoch": 206,
+    "timestamp": 1796696589,
+    "decision": 0.605,
     "command_pulse": [
-        0.6235,
-        0.3765
+        0.605,
+        0.395
     ],
     "features": [
-        0.6235,
-        0.3765
+        0.605,
+        0.395
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.9353,
+            "sensitivity": 0.9075,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.6235,
-                0.3765
+                0.605,
+                0.395
             ],
-            "intensity": 0.247
+            "intensity": 0.21
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.1235
+            "bias_shift": 0.105
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "cf585c3b1731e0d81ce01871474a43280f8892a017dbb3da4ce18e226ba8f5e6535108d72ad34d712d77a245d0762c4bf280d71c695d2c06ee4669dfe5d22319"
+    "quantum_cid": "7aecefa79fb6ed4a888a50e37256fa743d8a6992cf10765ece532deb0769293cb7fca011ecc84bb817515cf579f4e2384909d826bd9def9cf718c0a2d2463670"
 }
