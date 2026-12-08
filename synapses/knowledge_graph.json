@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "breaker: earth-leakage",
-        "György",
-        "Golomán",
         "professional basketball",
         "Amrit",
         "Express: The",
@@ -99,11 +96,12 @@
         "Samuel",
         "Samuel Loch",
         "Dual",
-        "and two"
+        "and two",
+        "Bendje",
+        "Bendje department",
+        "lies Port-Gentil"
     ],
     "edges": [
-        "Miyapur: --[miyapur,]--> neighbourhood the",
-        "Huon --[peninsula:]--> Huon Peninsula",
         "Discovery --[land]--> Company: The",
         "Krelikiejmy: --[krelikiejmy]--> village the",
         "Hms --[sussex]--> (1693): HMS",
@@ -251,6 +249,8 @@
         "English --[prepositions:]--> English prepositions",
         "That --[function]--> the head",
         "Samuel --[loch:]--> Samuel Loch",
-        "Dual --[olympian]--> and two"
+        "Dual --[olympian]--> and two",
+        "Bendje --[(department):]--> Bendje department",
+        "The --[capital]--> lies Port-Gentil"
     ]
 }
