@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "professional basketball",
-        "Amrit",
         "Express: The",
         "1904",
         "Bennett Cup:",
@@ -99,10 +97,11 @@
         "and two",
         "Bendje",
         "Bendje department",
-        "lies Port-Gentil"
+        "lies Port-Gentil",
+        "Sherry",
+        "Sherry Rich"
     ],
     "edges": [
-        "Discovery --[land]--> Company: The",
         "Krelikiejmy: --[krelikiejmy]--> village the",
         "Hms --[sussex]--> (1693): HMS",
         "Unshakeable --[(planetboom]--> song): Unshakeable",
@@ -251,6 +250,7 @@
         "Samuel --[loch:]--> Samuel Loch",
         "Dual --[olympian]--> and two",
         "Bendje --[(department):]--> Bendje department",
-        "The --[capital]--> lies Port-Gentil"
+        "The --[capital]--> lies Port-Gentil",
+        "Sherry --[rich:]--> Sherry Rich"
     ]
 }
