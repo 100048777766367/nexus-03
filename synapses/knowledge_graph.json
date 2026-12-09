@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Express: The",
-        "1904",
         "Bennett Cup:",
         "Christian",
         "Christian Zais",
@@ -99,10 +97,11 @@
         "Bendje department",
         "lies Port-Gentil",
         "Sherry",
-        "Sherry Rich"
+        "Sherry Rich",
+        "Castlereagh",
+        "The Castlereagh"
     ],
     "edges": [
-        "Krelikiejmy: --[krelikiejmy]--> village the",
         "Hms --[sussex]--> (1693): HMS",
         "Unshakeable --[(planetboom]--> song): Unshakeable",
         "Was --[released]--> February 2020,",
@@ -251,6 +250,7 @@
         "Dual --[olympian]--> and two",
         "Bendje --[(department):]--> Bendje department",
         "The --[capital]--> lies Port-Gentil",
-        "Sherry --[rich:]--> Sherry Rich"
+        "Sherry --[rich:]--> Sherry Rich",
+        "Castlereagh --[league:]--> The Castlereagh"
     ]
 }
