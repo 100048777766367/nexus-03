@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bennett Cup:",
-        "Christian",
         "Christian Zais",
         "Zai",
         "born Cannstatt,",
@@ -99,10 +97,11 @@
         "Sherry",
         "Sherry Rich",
         "Castlereagh",
-        "The Castlereagh"
+        "The Castlereagh",
+        "Where",
+        "Arches Used"
     ],
     "edges": [
-        "Hms --[sussex]--> (1693): HMS",
         "Unshakeable --[(planetboom]--> song): Unshakeable",
         "Was --[released]--> February 2020,",
         "Flat --[out]--> (horse): Flat",
@@ -251,6 +250,7 @@
         "Bendje --[(department):]--> Bendje department",
         "The --[capital]--> lies Port-Gentil",
         "Sherry --[rich:]--> Sherry Rich",
-        "Castlereagh --[league:]--> The Castlereagh"
+        "Castlereagh --[league:]--> The Castlereagh",
+        "Where --[the]--> Arches Used"
     ]
 }
