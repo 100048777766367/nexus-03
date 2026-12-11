@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Christian Zais",
-        "Zai",
         "born Cannstatt,",
         "Irma's",
         "Irma's Original,",
@@ -99,10 +97,11 @@
         "Castlereagh",
         "The Castlereagh",
         "Where",
-        "Arches Used"
+        "Arches Used",
+        "Whitehall",
+        "Park: Whitehall"
     ],
     "edges": [
-        "Unshakeable --[(planetboom]--> song): Unshakeable",
         "Was --[released]--> February 2020,",
         "Flat --[out]--> (horse): Flat",
         "Bred --[florida,]--> won nine",
@@ -251,6 +250,7 @@
         "The --[capital]--> lies Port-Gentil",
         "Sherry --[rich:]--> Sherry Rich",
         "Castlereagh --[league:]--> The Castlereagh",
-        "Where --[the]--> Arches Used"
+        "Where --[the]--> Arches Used",
+        "Whitehall --[state]--> Park: Whitehall"
     ]
 }
