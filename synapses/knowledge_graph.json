@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "born Cannstatt,",
-        "Irma's",
-        "Irma's Original,",
-        "Was",
         "1989",
         "Autol:",
         "Deportivo Autol",
@@ -99,11 +95,13 @@
         "Where",
         "Arches Used",
         "Whitehall",
-        "Park: Whitehall"
+        "Park: Whitehall",
+        "Ciocani:",
+        "commune Vaslui",
+        "Composed",
+        "villages: Ciocani,"
     ],
     "edges": [
-        "Was --[released]--> February 2020,",
-        "Flat --[out]--> (horse): Flat",
         "Bred --[florida,]--> won nine",
         "Yeni --[mersin]--> İdmanyurdu: Yeni",
         "The --[football]--> team currently",
@@ -251,6 +249,8 @@
         "Sherry --[rich:]--> Sherry Rich",
         "Castlereagh --[league:]--> The Castlereagh",
         "Where --[the]--> Arches Used",
-        "Whitehall --[state]--> Park: Whitehall"
+        "Whitehall --[state]--> Park: Whitehall",
+        "Ciocani: --[ciocani]--> commune Vaslui",
+        "Composed --[four]--> villages: Ciocani,"
     ]
 }
