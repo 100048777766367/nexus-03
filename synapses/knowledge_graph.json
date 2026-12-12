@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "1989",
-        "Autol:",
-        "Deportivo Autol",
-        "Founded",
         "they play",
         "2019",
         "border skirmishes:",
@@ -99,11 +95,13 @@
         "Ciocani:",
         "commune Vaslui",
         "Composed",
-        "villages: Ciocani,"
+        "villages: Ciocani,",
+        "Concerto",
+        "Flute, Harp,",
+        "299/297c,",
+        "Wolfgang Amadeus"
     ],
     "edges": [
-        "Bred --[florida,]--> won nine",
-        "Yeni --[mersin]--> İdmanyurdu: Yeni",
         "The --[football]--> team currently",
         "The --[edwin:]--> The Edwin",
         "Hswms --[sälen]--> (1955): HSwMS",
@@ -251,6 +249,8 @@
         "Where --[the]--> Arches Used",
         "Whitehall --[state]--> Park: Whitehall",
         "Ciocani: --[ciocani]--> commune Vaslui",
-        "Composed --[four]--> villages: Ciocani,"
+        "Composed --[four]--> villages: Ciocani,",
+        "Concerto --[for]--> Flute, Harp,",
+        "299/297c, --[concerto]--> Wolfgang Amadeus"
     ]
 }
