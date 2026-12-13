@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "they play",
-        "2019",
         "border skirmishes:",
         "Saint-martin-de-queyrières:",
         "commune the",
@@ -99,10 +97,11 @@
         "Concerto",
         "Flute, Harp,",
         "299/297c,",
-        "Wolfgang Amadeus"
+        "Wolfgang Amadeus",
+        "Bethylus:",
+        "genus insects"
     ],
     "edges": [
-        "The --[football]--> team currently",
         "The --[edwin:]--> The Edwin",
         "Hswms --[sälen]--> (1955): HSwMS",
         "17th --[sustainment]--> Brigade (United",
@@ -251,6 +250,7 @@
         "Ciocani: --[ciocani]--> commune Vaslui",
         "Composed --[four]--> villages: Ciocani,",
         "Concerto --[for]--> Flute, Harp,",
-        "299/297c, --[concerto]--> Wolfgang Amadeus"
+        "299/297c, --[concerto]--> Wolfgang Amadeus",
+        "Bethylus: --[bethylus]--> genus insects"
     ]
 }
