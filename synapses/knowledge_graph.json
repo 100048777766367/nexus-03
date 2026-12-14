@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Giuseppe",
-        "Nasini: Giuseppe",
         "Paris:",
         "Paris: Poem",
         "Sabunçu",
@@ -99,10 +97,11 @@
         "genus insects",
         "Millennium",
         "Millennium Place",
-        "completes Boston's"
+        "completes Boston's",
+        "Dromore",
+        "(County Clare):"
     ],
     "edges": [
-        "17th --[sustainment]--> Brigade (United",
         "Parilimya --[waitotarana:]--> Parilimya waitotarana",
         "Fossils --[the]--> species date",
         "The --[merry]--> Zingara: The",
@@ -251,6 +250,7 @@
         "299/297c, --[concerto]--> Wolfgang Amadeus",
         "Bethylus: --[bethylus]--> genus insects",
         "Millennium --[place:]--> Millennium Place",
-        "The --[building]--> completes Boston's"
+        "The --[building]--> completes Boston's",
+        "Dromore --[castle]--> (County Clare):"
     ]
 }
