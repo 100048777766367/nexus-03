@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "border skirmishes:",
-        "Saint-martin-de-queyrières:",
-        "commune the",
         "Giuseppe",
         "Nasini: Giuseppe",
         "Paris:",
@@ -99,11 +96,12 @@
         "299/297c,",
         "Wolfgang Amadeus",
         "Bethylus:",
-        "genus insects"
+        "genus insects",
+        "Millennium",
+        "Millennium Place",
+        "completes Boston's"
     ],
     "edges": [
-        "The --[edwin:]--> The Edwin",
-        "Hswms --[sälen]--> (1955): HSwMS",
         "17th --[sustainment]--> Brigade (United",
         "Parilimya --[waitotarana:]--> Parilimya waitotarana",
         "Fossils --[the]--> species date",
@@ -251,6 +249,8 @@
         "Composed --[four]--> villages: Ciocani,",
         "Concerto --[for]--> Flute, Harp,",
         "299/297c, --[concerto]--> Wolfgang Amadeus",
-        "Bethylus: --[bethylus]--> genus insects"
+        "Bethylus: --[bethylus]--> genus insects",
+        "Millennium --[place:]--> Millennium Place",
+        "The --[building]--> completes Boston's"
     ]
 }
