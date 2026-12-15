@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Paris:",
-        "Paris: Poem",
-        "Sabunçu",
         "Sabunchu district",
         "Bhind",
         "constituency: Bhind",
@@ -99,11 +96,12 @@
         "Millennium Place",
         "completes Boston's",
         "Dromore",
-        "(County Clare):"
+        "(County Clare):",
+        "Olson:",
+        "Gehard Olson",
+        "who served"
     ],
     "edges": [
-        "Parilimya --[waitotarana:]--> Parilimya waitotarana",
-        "Fossils --[the]--> species date",
         "The --[merry]--> Zingara: The",
         "Gilbert's --[five]--> burlesques opera",
         "All --[that]--> May Rhyme:",
@@ -251,6 +249,8 @@
         "Bethylus: --[bethylus]--> genus insects",
         "Millennium --[place:]--> Millennium Place",
         "The --[building]--> completes Boston's",
-        "Dromore --[castle]--> (County Clare):"
+        "Dromore --[castle]--> (County Clare):",
+        "Olson: --[alec]--> Gehard Olson",
+        "State --[minnesota]--> who served"
     ]
 }
