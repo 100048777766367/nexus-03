@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 217,
+        "generation_epoch": 218,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "c57d1597b934fee53ec20ba31b8c6dbaf77d2537bb5498e8cb2138ed635f2a5938ea3f8444d30e0e0ef5b8d6c98008e4cbf2a7b59f511f890dd48537b360a3e0"
+        "prev_cid": "5e8f334dc8c7ccc00f037475c6055606bdb730be7832d09e95eb0f0ff6695c32d6f27dd216591e0b7d50dd466b39ed235f7b6d58b59067ff1143c97cd4f73b7e"
     },
-    "generation_epoch": 217,
-    "timestamp": 1797363728,
-    "decision": 0.5773,
+    "generation_epoch": 218,
+    "timestamp": 1797412514,
+    "decision": 0.5843,
     "command_pulse": [
-        0.5773,
-        0.4227
+        0.5843,
+        0.4157
     ],
     "features": [
-        0.5773,
-        0.4227
+        0.5843,
+        0.4157
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8659,
+            "sensitivity": 0.8765,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5773,
-                0.4227
+                0.5843,
+                0.4157
             ],
-            "intensity": 0.1546
+            "intensity": 0.1686
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0773
+            "bias_shift": 0.0843
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "5e8f334dc8c7ccc00f037475c6055606bdb730be7832d09e95eb0f0ff6695c32d6f27dd216591e0b7d50dd466b39ed235f7b6d58b59067ff1143c97cd4f73b7e"
+    "quantum_cid": "8356b725a214aad6696e6060cc80c5d797414f054ddca5500e11e5286c44fad9988e633eeace8ff346afc10785f1f83c2871b6432c858cab8fbe81ecc5eee1b6"
 }

@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sabunchu district",
-        "Bhind",
         "constituency: Bhind",
         "1961",
         "500: The",
@@ -99,10 +97,11 @@
         "(County Clare):",
         "Olson:",
         "Gehard Olson",
-        "who served"
+        "who served",
+        "Deceptions:",
+        "1990 erotic"
     ],
     "edges": [
-        "The --[merry]--> Zingara: The",
         "Gilbert's --[five]--> burlesques opera",
         "All --[that]--> May Rhyme:",
         "Was --[released]--> 1995 Trance",
@@ -251,6 +250,7 @@
         "The --[building]--> completes Boston's",
         "Dromore --[castle]--> (County Clare):",
         "Olson: --[alec]--> Gehard Olson",
-        "State --[minnesota]--> who served"
+        "State --[minnesota]--> who served",
+        "Deceptions: --[deceptions]--> 1990 erotic"
     ]
 }
