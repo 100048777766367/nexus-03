@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "constituency: Bhind",
-        "1961",
         "500: The",
         "Greenbank",
         "Synagogue: Greenbank",
@@ -99,10 +97,11 @@
         "Gehard Olson",
         "who served",
         "Deceptions:",
-        "1990 erotic"
+        "1990 erotic",
+        "Night",
+        "Night Adventure"
     ],
     "edges": [
-        "Gilbert's --[five]--> burlesques opera",
         "All --[that]--> May Rhyme:",
         "Was --[released]--> 1995 Trance",
         "Ambulyx --[johnsoni:]--> Ambulyx johnsoni",
@@ -251,6 +250,7 @@
         "Dromore --[castle]--> (County Clare):",
         "Olson: --[alec]--> Gehard Olson",
         "State --[minnesota]--> who served",
-        "Deceptions: --[deceptions]--> 1990 erotic"
+        "Deceptions: --[deceptions]--> 1990 erotic",
+        "Night --[adventure:]--> Night Adventure"
     ]
 }
