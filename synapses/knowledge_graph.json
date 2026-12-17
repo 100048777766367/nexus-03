@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "500: The",
-        "Greenbank",
         "Synagogue: Greenbank",
         "Tripp",
         "South Dakota:",
@@ -99,10 +97,11 @@
         "Deceptions:",
         "1990 erotic",
         "Night",
-        "Night Adventure"
+        "Night Adventure",
+        "Arbaaz",
+        "filmography: Arbaaz"
     ],
     "edges": [
-        "All --[that]--> May Rhyme:",
         "Was --[released]--> 1995 Trance",
         "Ambulyx --[johnsoni:]--> Ambulyx johnsoni",
         "Parks --[and]--> Recreation season",
@@ -251,6 +250,7 @@
         "Olson: --[alec]--> Gehard Olson",
         "State --[minnesota]--> who served",
         "Deceptions: --[deceptions]--> 1990 erotic",
-        "Night --[adventure:]--> Night Adventure"
+        "Night --[adventure:]--> Night Adventure",
+        "Arbaaz --[khan]--> filmography: Arbaaz"
     ]
 }
