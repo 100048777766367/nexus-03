@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 220,
+        "generation_epoch": 221,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "8baa91da06e030d89f09b049b4e92d5c75618c2fc51dab32ef40d2a695f45ae032004dcd3feab8cdc69adaa7cc004259ecffc771dee31d7a4be0477b2cb25450"
+        "prev_cid": "f6be29354f190d86799fbc3f186e0f4f8d3f708318ce34a41364393ec0f8f0606ab6556dc2209038e2b4552143b9c0a7697a345bb5da720badaf995f18f0e0d0"
     },
-    "generation_epoch": 220,
-    "timestamp": 1797488105,
-    "decision": 0.5662,
+    "generation_epoch": 221,
+    "timestamp": 1797520496,
+    "decision": 0.5738,
     "command_pulse": [
-        0.5662,
-        0.4338
+        0.5738,
+        0.4262
     ],
     "features": [
-        0.5662,
-        0.4338
+        0.5738,
+        0.4262
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8493,
+            "sensitivity": 0.8607,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5662,
-                0.4338
+                0.5738,
+                0.4262
             ],
-            "intensity": 0.1324
+            "intensity": 0.1476
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0662
+            "bias_shift": 0.0738
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "f6be29354f190d86799fbc3f186e0f4f8d3f708318ce34a41364393ec0f8f0606ab6556dc2209038e2b4552143b9c0a7697a345bb5da720badaf995f18f0e0d0"
+    "quantum_cid": "f86a4f88808ceae1c072d3c29b4f787a8218d625552406fff87de7e592c3416f308bbdcbf8ef0aa50fc51258fb695805838e0bbf778aa1d794b762f94eea617a"
 }

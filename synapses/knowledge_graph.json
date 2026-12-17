@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Synagogue: Greenbank",
-        "Tripp",
         "South Dakota:",
         "State",
         "Dakota",
@@ -99,10 +97,11 @@
         "Night",
         "Night Adventure",
         "Arbaaz",
-        "filmography: Arbaaz"
+        "filmography: Arbaaz",
+        "Meconematinae:",
+        "subfamily the"
     ],
     "edges": [
-        "Was --[released]--> 1995 Trance",
         "Ambulyx --[johnsoni:]--> Ambulyx johnsoni",
         "Parks --[and]--> Recreation season",
         "New --[mills]--> Town Hall:",
@@ -251,6 +250,7 @@
         "State --[minnesota]--> who served",
         "Deceptions: --[deceptions]--> 1990 erotic",
         "Night --[adventure:]--> Night Adventure",
-        "Arbaaz --[khan]--> filmography: Arbaaz"
+        "Arbaaz --[khan]--> filmography: Arbaaz",
+        "Meconematinae: --[meconematinae]--> subfamily the"
     ]
 }
