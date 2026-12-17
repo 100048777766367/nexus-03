@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "South Dakota:",
-        "State",
-        "Dakota",
         "The",
         "census, the",
         "David",
@@ -99,11 +96,12 @@
         "Arbaaz",
         "filmography: Arbaaz",
         "Meconematinae:",
-        "subfamily the"
+        "subfamily the",
+        "Gaumee",
+        "\"Gaumee Salaam\"",
+        "were written"
     ],
     "edges": [
-        "Ambulyx --[johnsoni:]--> Ambulyx johnsoni",
-        "Parks --[and]--> Recreation season",
         "New --[mills]--> Town Hall:",
         "Constructed --[local]--> gritsto",
         "Commerce --[raiding:]--> Commerce raiding",
@@ -251,6 +249,8 @@
         "Deceptions: --[deceptions]--> 1990 erotic",
         "Night --[adventure:]--> Night Adventure",
         "Arbaaz --[khan]--> filmography: Arbaaz",
-        "Meconematinae: --[meconematinae]--> subfamily the"
+        "Meconematinae: --[meconematinae]--> subfamily the",
+        "Gaumee --[salaam:]--> \"Gaumee Salaam\"",
+        "The --[lyrics]--> were written"
     ]
 }
