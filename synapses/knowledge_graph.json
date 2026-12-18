@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The",
-        "census, the",
         "David",
         "David Kelly",
         "Hollywood",
@@ -99,10 +97,11 @@
         "subfamily the",
         "Gaumee",
         "\"Gaumee Salaam\"",
-        "were written"
+        "were written",
+        "East",
+        "Medical Center:"
     ],
     "edges": [
-        "New --[mills]--> Town Hall:",
         "Constructed --[local]--> gritsto",
         "Commerce --[raiding:]--> Commerce raiding",
         "Byrd's --[ame]--> Church: Byrd's",
@@ -251,6 +250,7 @@
         "Arbaaz --[khan]--> filmography: Arbaaz",
         "Meconematinae: --[meconematinae]--> subfamily the",
         "Gaumee --[salaam:]--> \"Gaumee Salaam\"",
-        "The --[lyrics]--> were written"
+        "The --[lyrics]--> were written",
+        "East --[avenue]--> Medical Center:"
     ]
 }
