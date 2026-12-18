@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "David",
-        "David Kelly",
         "Hollywood",
         "Hollywood Pictures",
         "Fernandinho",
@@ -99,10 +97,11 @@
         "\"Gaumee Salaam\"",
         "were written",
         "East",
-        "Medical Center:"
+        "Medical Center:",
+        "Jägala",
+        "Jägala Airfield"
     ],
     "edges": [
-        "Constructed --[local]--> gritsto",
         "Commerce --[raiding:]--> Commerce raiding",
         "Byrd's --[ame]--> Church: Byrd's",
         "Acacia --[havilandiorum:]--> Acacia havilandiorum,",
@@ -251,6 +250,7 @@
         "Meconematinae: --[meconematinae]--> subfamily the",
         "Gaumee --[salaam:]--> \"Gaumee Salaam\"",
         "The --[lyrics]--> were written",
-        "East --[avenue]--> Medical Center:"
+        "East --[avenue]--> Medical Center:",
+        "Jägala --[airfield:]--> Jägala Airfield"
     ]
 }
