@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 224,
+        "generation_epoch": 225,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "c3147f1177568c470336c7cfe0c5928b77bd55292e41f541f79f349ef347033117ffb97c2e06f0bc462cc5347757e2f06dc1f3158cc4f68c49894a3d0871f2ae"
+        "prev_cid": "217d6103014b4639e3c96579e5ba007dd0281ad4427cd9a526ee6c67907a99c836b84287540f4ff24b21a6ade7bbe08c0441e7548772444708356c96999471d5"
     },
-    "generation_epoch": 224,
-    "timestamp": 1797606574,
-    "decision": 0.5828,
+    "generation_epoch": 225,
+    "timestamp": 1797626371,
+    "decision": 0.6014,
     "command_pulse": [
-        0.5828,
-        0.4172
+        0.6014,
+        0.3986
     ],
     "features": [
-        0.5828,
-        0.4172
+        0.6014,
+        0.3986
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8742,
+            "sensitivity": 0.9021,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5828,
-                0.4172
+                0.6014,
+                0.3986
             ],
-            "intensity": 0.1656
+            "intensity": 0.2028
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0828
+            "bias_shift": 0.1014
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "217d6103014b4639e3c96579e5ba007dd0281ad4427cd9a526ee6c67907a99c836b84287540f4ff24b21a6ade7bbe08c0441e7548772444708356c96999471d5"
+    "quantum_cid": "13429e8747d62b32aedffdbabf572b1ae12def4717e58bb631cc07be1283bff51ab80b0dd5c0e4f43e78b39f2a1311f827d881000ad262a98f96c45680da1a7f"
 }

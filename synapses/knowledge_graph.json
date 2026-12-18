@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Hollywood",
-        "Hollywood Pictures",
-        "Fernandinho",
-        "born May",
         "Sport",
         "Sport stacking,",
         "Alexandros",
@@ -99,11 +95,13 @@
         "East",
         "Medical Center:",
         "Jägala",
-        "Jägala Airfield"
+        "Jägala Airfield",
+        "Playa",
+        "Playa Made",
+        "Was",
+        "February 18,"
     ],
     "edges": [
-        "Commerce --[raiding:]--> Commerce raiding",
-        "Byrd's --[ame]--> Church: Byrd's",
         "Acacia --[havilandiorum:]--> Acacia havilandiorum,",
         "Gwyddelwern: --[gwyddelwern]--> small village",
         "Bad --[bodenteich:]--> Bad Bodenteich",
@@ -251,6 +249,8 @@
         "Gaumee --[salaam:]--> \"Gaumee Salaam\"",
         "The --[lyrics]--> were written",
         "East --[avenue]--> Medical Center:",
-        "Jägala --[airfield:]--> Jägala Airfield"
+        "Jägala --[airfield:]--> Jägala Airfield",
+        "Playa --[made:]--> Playa Made",
+        "Was --[released]--> February 18,"
     ]
 }
