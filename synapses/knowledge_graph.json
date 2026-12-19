@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Finta:",
-        "[1994] SCR",
-        "found that",
-        "Setpoint",
         "system): cybernetics",
         "Jarry",
         "Jarry Park",
@@ -99,11 +95,13 @@
         "Cream",
         "soup: Cream",
         "Alfredo",
-        "Rojo: Alfredo"
+        "Rojo: Alfredo",
+        "Dave",
+        "David",
+        "Duff",
+        "Australian rules"
     ],
     "edges": [
-        "Micronoctua: --[micronoctua]--> monotypic moth",
-        "Its --[only]--> species, Micronoctua",
         "William --[henry]--> Pettett: William",
         "Nast --[trinity]--> United Methodist",
         "Pycnochromis --[acares:]--> Pycnochromis acares",
@@ -251,6 +249,8 @@
         "Was --[released]--> February 18,",
         "The --[politician]--> (book): The",
         "Cream --[broccoli]--> soup: Cream",
-        "Alfredo --[guati]--> Rojo: Alfredo"
+        "Alfredo --[guati]--> Rojo: Alfredo",
+        "Dave --[duff:]--> David",
+        "Duff --[was]--> Australian rules"
     ]
 }
