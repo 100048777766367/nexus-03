@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Sport",
-        "Sport stacking,",
         "Alexandros",
         "Alexandros Papanastasiou",
         "Lung",
@@ -99,10 +97,11 @@
         "Playa",
         "Playa Made",
         "Was",
-        "February 18,"
+        "February 18,",
+        "The",
+        "(book): The"
     ],
     "edges": [
-        "Acacia --[havilandiorum:]--> Acacia havilandiorum,",
         "Gwyddelwern: --[gwyddelwern]--> small village",
         "Bad --[bodenteich:]--> Bad Bodenteich",
         "Micronoctua: --[micronoctua]--> monotypic moth",
@@ -251,6 +250,7 @@
         "East --[avenue]--> Medical Center:",
         "Jägala --[airfield:]--> Jägala Airfield",
         "Playa --[made:]--> Playa Made",
-        "Was --[released]--> February 18,"
+        "Was --[released]--> February 18,",
+        "The --[politician]--> (book): The"
     ]
 }
