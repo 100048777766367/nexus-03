@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Lung",
-        "lung counter",
         "Finta:",
         "[1994] SCR",
         "found that",
@@ -99,10 +97,11 @@
         "The",
         "(book): The",
         "Cream",
-        "soup: Cream"
+        "soup: Cream",
+        "Alfredo",
+        "Rojo: Alfredo"
     ],
     "edges": [
-        "Bad --[bodenteich:]--> Bad Bodenteich",
         "Micronoctua: --[micronoctua]--> monotypic moth",
         "Its --[only]--> species, Micronoctua",
         "William --[henry]--> Pettett: William",
@@ -251,6 +250,7 @@
         "Playa --[made:]--> Playa Made",
         "Was --[released]--> February 18,",
         "The --[politician]--> (book): The",
-        "Cream --[broccoli]--> soup: Cream"
+        "Cream --[broccoli]--> soup: Cream",
+        "Alfredo --[guati]--> Rojo: Alfredo"
     ]
 }
