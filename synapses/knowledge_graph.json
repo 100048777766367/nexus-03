@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Alexandros",
-        "Alexandros Papanastasiou",
         "Lung",
         "lung counter",
         "Finta:",
@@ -99,10 +97,11 @@
         "Was",
         "February 18,",
         "The",
-        "(book): The"
+        "(book): The",
+        "Cream",
+        "soup: Cream"
     ],
     "edges": [
-        "Gwyddelwern: --[gwyddelwern]--> small village",
         "Bad --[bodenteich:]--> Bad Bodenteich",
         "Micronoctua: --[micronoctua]--> monotypic moth",
         "Its --[only]--> species, Micronoctua",
@@ -251,6 +250,7 @@
         "Jägala --[airfield:]--> Jägala Airfield",
         "Playa --[made:]--> Playa Made",
         "Was --[released]--> February 18,",
-        "The --[politician]--> (book): The"
+        "The --[politician]--> (book): The",
+        "Cream --[broccoli]--> soup: Cream"
     ]
 }
