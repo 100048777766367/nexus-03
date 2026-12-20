@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Jarry Park",
-        "Hms",
         "(1851): HMS",
         "She",
         "ordered April",
@@ -99,10 +97,11 @@
         "Duff",
         "Australian rules",
         "Roundhead",
-        "Roundhead Studios"
+        "Roundhead Studios",
+        "Downtown",
+        "Transit Tunnel:"
     ],
     "edges": [
-        "Nast --[trinity]--> United Methodist",
         "Pycnochromis --[acares:]--> Pycnochromis acares",
         "Fantastic --[light:]--> Fantastic Light",
         "Was --[foaled]--> the United",
@@ -251,6 +250,7 @@
         "Alfredo --[guati]--> Rojo: Alfredo",
         "Dave --[duff:]--> David",
         "Duff --[was]--> Australian rules",
-        "Roundhead --[studios:]--> Roundhead Studios"
+        "Roundhead --[studios:]--> Roundhead Studios",
+        "Downtown --[seattle]--> Transit Tunnel:"
     ]
 }
