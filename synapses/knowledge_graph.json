@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "system): cybernetics",
-        "Jarry",
         "Jarry Park",
         "Hms",
         "(1851): HMS",
@@ -99,10 +97,11 @@
         "Dave",
         "David",
         "Duff",
-        "Australian rules"
+        "Australian rules",
+        "Roundhead",
+        "Roundhead Studios"
     ],
     "edges": [
-        "William --[henry]--> Pettett: William",
         "Nast --[trinity]--> United Methodist",
         "Pycnochromis --[acares:]--> Pycnochromis acares",
         "Fantastic --[light:]--> Fantastic Light",
@@ -251,6 +250,7 @@
         "Cream --[broccoli]--> soup: Cream",
         "Alfredo --[guati]--> Rojo: Alfredo",
         "Dave --[duff:]--> David",
-        "Duff --[was]--> Australian rules"
+        "Duff --[was]--> Australian rules",
+        "Roundhead --[studios:]--> Roundhead Studios"
     ]
 }
