@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "ordered April",
-        "Rally",
         "Democracy and",
         "the rul",
         "July",
@@ -99,10 +97,11 @@
         "Downtown",
         "Transit Tunnel:",
         "Turning",
-        "Girls: Turning"
+        "Girls: Turning",
+        "Marlens:",
+        "was commune"
     ],
     "edges": [
-        "Fantastic --[light:]--> Fantastic Light",
         "Was --[foaled]--> the United",
         "Heapey: --[heapey]--> village and",
         "The --[village]--> two miles",
@@ -251,6 +250,7 @@
         "Duff --[was]--> Australian rules",
         "Roundhead --[studios:]--> Roundhead Studios",
         "Downtown --[seattle]--> Transit Tunnel:",
-        "Turning --[the]--> Girls: Turning"
+        "Turning --[the]--> Girls: Turning",
+        "Marlens: --[marlens]--> was commune"
     ]
 }

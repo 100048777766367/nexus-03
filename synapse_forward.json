@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 232,
+        "generation_epoch": 233,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "73c62219254b2dc39679df5ac4f34690c4aec04b9ea96541644be446cf10c234d32634ae81b2019ed6f384804b5bf97b7925c406591e5ea47d3e631791210f78"
+        "prev_cid": "d7f5f318c97fec02c744e01f53c1d938a3c08710b6364746c4f9b0e748f886a5c540e69e3b00049a653a083d41ade36b0b6f49a1391f7f75b02abe749b8e051e"
     },
-    "generation_epoch": 232,
-    "timestamp": 1797797517,
-    "decision": 0.5937,
+    "generation_epoch": 233,
+    "timestamp": 1797810226,
+    "decision": 0.5769,
     "command_pulse": [
-        0.5937,
-        0.4063
+        0.5769,
+        0.4231
     ],
     "features": [
-        0.5937,
-        0.4063
+        0.5769,
+        0.4231
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8905,
+            "sensitivity": 0.8653,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5937,
-                0.4063
+                0.5769,
+                0.4231
             ],
-            "intensity": 0.1874
+            "intensity": 0.1538
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0937
+            "bias_shift": 0.0769
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "d7f5f318c97fec02c744e01f53c1d938a3c08710b6364746c4f9b0e748f886a5c540e69e3b00049a653a083d41ade36b0b6f49a1391f7f75b02abe749b8e051e"
+    "quantum_cid": "5bbb83897e005c4596d205c8b5fda5b7a65bc548cf8a0c61700341ca900489f0f347863b9dff070fe9bf2d41d87ad8588b39b98036096ba79804768ca89eb379"
 }
