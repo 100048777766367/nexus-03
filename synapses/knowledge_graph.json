@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "July",
-        "The following",
-        "Sleepy",
-        "Wyoming: Sleepy",
         "was 1,308",
         "Gianmarco",
         "Gianmarco Lucchesi",
@@ -99,11 +95,13 @@
         "Marlens:",
         "was commune",
         "Nobel",
-        "Nobel Biocare"
+        "Nobel Biocare",
+        "Alfrick",
+        "Alfrick Pound",
+        "Part",
+        "civi"
     ],
     "edges": [
-        "Heapey: --[heapey]--> village and",
-        "The --[village]--> two miles",
         "Odd --[isaachsen]--> Willoch: Odd",
         "New --[buffalo]--> Township, Michigan:",
         "The --[2020]--> census, the",
@@ -251,6 +249,8 @@
         "Downtown --[seattle]--> Transit Tunnel:",
         "Turning --[the]--> Girls: Turning",
         "Marlens: --[marlens]--> was commune",
-        "Nobel --[biocare:]--> Nobel Biocare"
+        "Nobel --[biocare:]--> Nobel Biocare",
+        "Alfrick --[pound:]--> Alfrick Pound",
+        "Part --[the]--> civi"
     ]
 }
