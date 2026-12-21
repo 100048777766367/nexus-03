@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Democracy and",
-        "the rul",
         "July",
         "The following",
         "Sleepy",
@@ -99,10 +97,11 @@
         "Turning",
         "Girls: Turning",
         "Marlens:",
-        "was commune"
+        "was commune",
+        "Nobel",
+        "Nobel Biocare"
     ],
     "edges": [
-        "Was --[foaled]--> the United",
         "Heapey: --[heapey]--> village and",
         "The --[village]--> two miles",
         "Odd --[isaachsen]--> Willoch: Odd",
@@ -251,6 +250,7 @@
         "Roundhead --[studios:]--> Roundhead Studios",
         "Downtown --[seattle]--> Transit Tunnel:",
         "Turning --[the]--> Girls: Turning",
-        "Marlens: --[marlens]--> was commune"
+        "Marlens: --[marlens]--> was commune",
+        "Nobel --[biocare:]--> Nobel Biocare"
     ]
 }
