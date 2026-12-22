@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "was 1,308",
-        "Gianmarco",
         "Gianmarco Lucchesi",
         "Scott",
         "Scott Ryan",
@@ -99,10 +97,11 @@
         "Alfrick",
         "Alfrick Pound",
         "Part",
-        "civi"
+        "civi",
+        "Wiesbaden-breckenheim:",
+        "one Wiesbaden's"
     ],
     "edges": [
-        "Odd --[isaachsen]--> Willoch: Odd",
         "New --[buffalo]--> Township, Michigan:",
         "The --[2020]--> census, the",
         "Malancourt: --[malancourt]--> commune the",
@@ -251,6 +250,7 @@
         "Marlens: --[marlens]--> was commune",
         "Nobel --[biocare:]--> Nobel Biocare",
         "Alfrick --[pound:]--> Alfrick Pound",
-        "Part --[the]--> civi"
+        "Part --[the]--> civi",
+        "Wiesbaden-breckenheim: --[breckenheim]--> one Wiesbaden's"
     ]
 }
