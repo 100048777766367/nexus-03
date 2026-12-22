@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Scott Ryan",
-        "Johannes",
-        "Johannes Martin",
         "Strongly",
         "Kristian Zahrtmann,",
         "Brothers: The",
@@ -99,11 +96,12 @@
         "Wiesbaden-breckenheim:",
         "one Wiesbaden's",
         "Nakamichi",
-        "The Nakamichi"
+        "The Nakamichi",
+        "1982",
+        "state election:",
+        "governmen"
     ],
     "edges": [
-        "The --[2020]--> census, the",
-        "Malancourt: --[malancourt]--> commune the",
         "Kołczewo: --[kołczewo]--> village the",
         "Cask'n --[flagon:]--> The Cask",
         "Xanthoparmelia --[saniensis:]--> Xanthoparmelia saniensis",
@@ -251,6 +249,8 @@
         "Alfrick --[pound:]--> Alfrick Pound",
         "Part --[the]--> civi",
         "Wiesbaden-breckenheim: --[breckenheim]--> one Wiesbaden's",
-        "Nakamichi --[dragon:]--> The Nakamichi"
+        "Nakamichi --[dragon:]--> The Nakamichi",
+        "1982 --[hessian]--> state election:",
+        "The --[outgoing]--> governmen"
     ]
 }
