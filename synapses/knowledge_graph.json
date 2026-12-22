@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Gianmarco Lucchesi",
-        "Scott",
         "Scott Ryan",
         "Johannes",
         "Johannes Martin",
@@ -99,10 +97,11 @@
         "Part",
         "civi",
         "Wiesbaden-breckenheim:",
-        "one Wiesbaden's"
+        "one Wiesbaden's",
+        "Nakamichi",
+        "The Nakamichi"
     ],
     "edges": [
-        "New --[buffalo]--> Township, Michigan:",
         "The --[2020]--> census, the",
         "Malancourt: --[malancourt]--> commune the",
         "Kołczewo: --[kołczewo]--> village the",
@@ -251,6 +250,7 @@
         "Nobel --[biocare:]--> Nobel Biocare",
         "Alfrick --[pound:]--> Alfrick Pound",
         "Part --[the]--> civi",
-        "Wiesbaden-breckenheim: --[breckenheim]--> one Wiesbaden's"
+        "Wiesbaden-breckenheim: --[breckenheim]--> one Wiesbaden's",
+        "Nakamichi --[dragon:]--> The Nakamichi"
     ]
 }
