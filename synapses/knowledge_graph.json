@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Strongly",
-        "Kristian Zahrtmann,",
         "Brothers: The",
         "Gorodovikovsk:",
         "town and",
@@ -99,10 +97,11 @@
         "The Nakamichi",
         "1982",
         "state election:",
-        "governmen"
+        "governmen",
+        "Sulphur",
+        "Cosmic Ray"
     ],
     "edges": [
-        "Kołczewo: --[kołczewo]--> village the",
         "Cask'n --[flagon:]--> The Cask",
         "Xanthoparmelia --[saniensis:]--> Xanthoparmelia saniensis",
         "Bill --[lantaff:]--> William Courtland",
@@ -251,6 +250,7 @@
         "Wiesbaden-breckenheim: --[breckenheim]--> one Wiesbaden's",
         "Nakamichi --[dragon:]--> The Nakamichi",
         "1982 --[hessian]--> state election:",
-        "The --[outgoing]--> governmen"
+        "The --[outgoing]--> governmen",
+        "Sulphur --[mountain]--> Cosmic Ray"
     ]
 }
