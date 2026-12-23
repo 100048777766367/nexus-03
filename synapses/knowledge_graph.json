@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Brothers: The",
-        "Gorodovikovsk:",
         "town and",
         "Watamou",
         "Watamou Lamien",
@@ -99,10 +97,11 @@
         "state election:",
         "governmen",
         "Sulphur",
-        "Cosmic Ray"
+        "Cosmic Ray",
+        "Arminiya:",
+        "also known"
     ],
     "edges": [
-        "Cask'n --[flagon:]--> The Cask",
         "Xanthoparmelia --[saniensis:]--> Xanthoparmelia saniensis",
         "Bill --[lantaff:]--> William Courtland",
         "India --[martínez:]--> Jenifer Yésica",
@@ -251,6 +250,7 @@
         "Nakamichi --[dragon:]--> The Nakamichi",
         "1982 --[hessian]--> state election:",
         "The --[outgoing]--> governmen",
-        "Sulphur --[mountain]--> Cosmic Ray"
+        "Sulphur --[mountain]--> Cosmic Ray",
+        "Arminiya: --[arminiya,]--> also known"
     ]
 }
