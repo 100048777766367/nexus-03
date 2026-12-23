@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "town and",
-        "Watamou",
-        "Watamou Lamien",
-        "Sacramento",
         "The Sacramento",
         "Jed",
         "The Jed",
@@ -99,11 +95,13 @@
         "Sulphur",
         "Cosmic Ray",
         "Arminiya:",
-        "also known"
+        "also known",
+        "Mexico",
+        "2018 Winter",
+        "Their",
+        "competitor para-alpine"
     ],
     "edges": [
-        "Xanthoparmelia --[saniensis:]--> Xanthoparmelia saniensis",
-        "Bill --[lantaff:]--> William Courtland",
         "India --[martínez:]--> Jenifer Yésica",
         "Star --[dojran:]--> Star Dojran",
         "The --[seat]--> the municipality",
@@ -251,6 +249,8 @@
         "1982 --[hessian]--> state election:",
         "The --[outgoing]--> governmen",
         "Sulphur --[mountain]--> Cosmic Ray",
-        "Arminiya: --[arminiya,]--> also known"
+        "Arminiya: --[arminiya,]--> also known",
+        "Mexico --[the]--> 2018 Winter",
+        "Their --[sole]--> competitor para-alpine"
     ]
 }
