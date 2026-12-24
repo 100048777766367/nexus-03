@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Pacific Ocean",
-        "English",
         "English prepositions",
         "That",
         "the head",
@@ -99,11 +97,11 @@
         "Meshingomesia",
         "and Indian",
         "Carlo",
-        "Carlo Mejo"
+        "Carlo Mejo",
+        "The Burton",
+        "1920, and"
     ],
     "edges": [
-        "The --[seat]--> the municipality",
-        "All --[saints]--> Church, Goxhill:",
         "Theatre: --[the]--> Theatre music",
         "Jeff --[hayden:]--> Jeffrey",
         "Hayden --[american]--> politician and",
@@ -251,6 +249,8 @@
         "Mexico --[the]--> 2018 Winter",
         "Their --[sole]--> competitor para-alpine",
         "Meshingomesia --[cemetery]--> and Indian",
-        "Carlo --[mejo:]--> Carlo Mejo"
+        "Carlo --[mejo:]--> Carlo Mejo",
+        "The --[burton:]--> The Burton",
+        "Was --[built]--> 1920, and"
     ]
 }
