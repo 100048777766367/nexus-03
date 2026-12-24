@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The Sacramento",
-        "Jed",
         "The Jed",
         "Flows",
         "Pacific Ocean",
@@ -99,10 +97,11 @@
         "Mexico",
         "2018 Winter",
         "Their",
-        "competitor para-alpine"
+        "competitor para-alpine",
+        "Meshingomesia",
+        "and Indian"
     ],
     "edges": [
-        "India --[martínez:]--> Jenifer Yésica",
         "Star --[dojran:]--> Star Dojran",
         "The --[seat]--> the municipality",
         "All --[saints]--> Church, Goxhill:",
@@ -251,6 +250,7 @@
         "Sulphur --[mountain]--> Cosmic Ray",
         "Arminiya: --[arminiya,]--> also known",
         "Mexico --[the]--> 2018 Winter",
-        "Their --[sole]--> competitor para-alpine"
+        "Their --[sole]--> competitor para-alpine",
+        "Meshingomesia --[cemetery]--> and Indian"
     ]
 }
