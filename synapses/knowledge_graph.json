@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "The Jed",
-        "Flows",
         "Pacific Ocean",
         "English",
         "English prepositions",
@@ -99,10 +97,11 @@
         "Their",
         "competitor para-alpine",
         "Meshingomesia",
-        "and Indian"
+        "and Indian",
+        "Carlo",
+        "Carlo Mejo"
     ],
     "edges": [
-        "Star --[dojran:]--> Star Dojran",
         "The --[seat]--> the municipality",
         "All --[saints]--> Church, Goxhill:",
         "Theatre: --[the]--> Theatre music",
@@ -251,6 +250,7 @@
         "Arminiya: --[arminiya,]--> also known",
         "Mexico --[the]--> 2018 Winter",
         "Their --[sole]--> competitor para-alpine",
-        "Meshingomesia --[cemetery]--> and Indian"
+        "Meshingomesia --[cemetery]--> and Indian",
+        "Carlo --[mejo:]--> Carlo Mejo"
     ]
 }
