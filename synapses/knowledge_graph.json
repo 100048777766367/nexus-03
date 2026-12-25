@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "the head",
-        "Samuel",
-        "Samuel Loch",
         "Dual",
         "and two",
         "Bendje",
@@ -99,11 +96,12 @@
         "The Burton",
         "1920, and",
         "Tead1:",
-        "enhancer factor"
+        "enhancer factor",
+        "Retecool:",
+        "weblog/webmagazine that",
+        "this project"
     ],
     "edges": [
-        "Jeff --[hayden:]--> Jeffrey",
-        "Hayden --[american]--> politician and",
         "Member --[the]--> Minnesota Democra",
         "Tahmasp --[tahmasp]--> was the",
         "Was --[the]--> eldest son",
@@ -251,6 +249,8 @@
         "Carlo --[mejo:]--> Carlo Mejo",
         "The --[burton:]--> The Burton",
         "Was --[built]--> 1920, and",
-        "Tead1: --[transcriptional]--> enhancer factor"
+        "Tead1: --[transcriptional]--> enhancer factor",
+        "Retecool: --[retecool]--> weblog/webmagazine that",
+        "The --[initiator]--> this project"
     ]
 }
