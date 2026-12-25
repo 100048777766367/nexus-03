@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Dual",
-        "and two",
         "Bendje",
         "Bendje department",
         "lies Port-Gentil",
@@ -99,10 +97,11 @@
         "enhancer factor",
         "Retecool:",
         "weblog/webmagazine that",
-        "this project"
+        "this project",
+        "Funkdafied",
+        "\"Funkdafied\" song"
     ],
     "edges": [
-        "Member --[the]--> Minnesota Democra",
         "Tahmasp --[tahmasp]--> was the",
         "Was --[the]--> eldest son",
         "Ikaw --[pag-ibig:]--> Ikaw Pag-Ibig",
@@ -251,6 +250,7 @@
         "Was --[built]--> 1920, and",
         "Tead1: --[transcriptional]--> enhancer factor",
         "Retecool: --[retecool]--> weblog/webmagazine that",
-        "The --[initiator]--> this project"
+        "The --[initiator]--> this project",
+        "Funkdafied --[(song):]--> \"Funkdafied\" song"
     ]
 }
