@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Where",
-        "Arches Used",
         "Whitehall",
         "Park: Whitehall",
         "Ciocani:",
@@ -99,10 +97,11 @@
         "Kaiser",
         "Arena: Kaiser",
         "Has",
-        "capa"
+        "capa",
+        "Pseudabispa:",
+        "Australian and"
     ],
     "edges": [
-        "Otobong --[nkanga:]--> Otobong Nkanga",
         "Jordan, --[minneapolis:]--> Jordan neighborhood",
         "Its --[boundaries]--> are Lowry",
         "Burgstall: --[burgstall]--> German term",
@@ -251,6 +250,7 @@
         "0806+35: --[0806+35]--> Lacertae object",
         "The --[redshift]--> the object",
         "Kaiser --[permanente]--> Arena: Kaiser",
-        "Has --[seating]--> capa"
+        "Has --[seating]--> capa",
+        "Pseudabispa: --[pseudabispa]--> Australian and"
     ]
 }
