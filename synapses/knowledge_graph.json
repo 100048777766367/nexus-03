@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Bendje",
-        "Bendje department",
-        "lies Port-Gentil",
         "Sherry",
         "Sherry Rich",
         "Castlereagh",
@@ -99,11 +96,12 @@
         "weblog/webmagazine that",
         "this project",
         "Funkdafied",
-        "\"Funkdafied\" song"
+        "\"Funkdafied\" song",
+        "0806+35:",
+        "Lacertae object",
+        "the object"
     ],
     "edges": [
-        "Tahmasp --[tahmasp]--> was the",
-        "Was --[the]--> eldest son",
         "Ikaw --[pag-ibig:]--> Ikaw Pag-Ibig",
         "Pomona, --[tabasco:]--> Pomona Maya",
         "Otobong --[nkanga:]--> Otobong Nkanga",
@@ -251,6 +249,8 @@
         "Tead1: --[transcriptional]--> enhancer factor",
         "Retecool: --[retecool]--> weblog/webmagazine that",
         "The --[initiator]--> this project",
-        "Funkdafied --[(song):]--> \"Funkdafied\" song"
+        "Funkdafied --[(song):]--> \"Funkdafied\" song",
+        "0806+35: --[0806+35]--> Lacertae object",
+        "The --[redshift]--> the object"
     ]
 }
