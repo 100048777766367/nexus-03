@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Ciocani:",
-        "commune Vaslui",
         "Composed",
         "villages: Ciocani,",
         "Concerto",
@@ -99,10 +97,11 @@
         "Pseudabispa:",
         "Australian and",
         "Frank",
-        "Frank Verstraete"
+        "Frank Verstraete",
+        "Cumbres",
+        "Cumbres hidalguía"
     ],
     "edges": [
-        "Its --[boundaries]--> are Lowry",
         "Burgstall: --[burgstall]--> German term",
         "American --[football]--> League: The",
         "Glorioso --[retorno]--> Quem Nunca",
@@ -251,6 +250,7 @@
         "Kaiser --[permanente]--> Arena: Kaiser",
         "Has --[seating]--> capa",
         "Pseudabispa: --[pseudabispa]--> Australian and",
-        "Frank --[verstraete:]--> Frank Verstraete"
+        "Frank --[verstraete:]--> Frank Verstraete",
+        "Cumbres --[hidalguía:]--> Cumbres hidalguía"
     ]
 }

@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 251,
+        "generation_epoch": 252,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "32eab8a8035f6f565b1809f6babed01dde1e36ee8640ac90ba8ccddf6335650bd6f7d41d3d6bd8dc9978a9145c278771351d553fe09ab69589335265f9c44d4a"
+        "prev_cid": "c5b6a03e10c0d6c97783cfab26a6dbff5d4876fe84c457ffd9fd9876ced224c6777e42341a0feb560dc38a3733e0b9fb9a41db97bea054c0054f4180982774f6"
     },
-    "generation_epoch": 251,
-    "timestamp": 1798316063,
-    "decision": 0.6023,
+    "generation_epoch": 252,
+    "timestamp": 1798328989,
+    "decision": 0.5932,
     "command_pulse": [
-        0.6023,
-        0.3977
+        0.5932,
+        0.4068
     ],
     "features": [
-        0.6023,
-        0.3977
+        0.5932,
+        0.4068
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.9034,
+            "sensitivity": 0.8898,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.6023,
-                0.3977
+                0.5932,
+                0.4068
             ],
-            "intensity": 0.2046
+            "intensity": 0.1864
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.1023
+            "bias_shift": 0.0932
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "c5b6a03e10c0d6c97783cfab26a6dbff5d4876fe84c457ffd9fd9876ced224c6777e42341a0feb560dc38a3733e0b9fb9a41db97bea054c0054f4180982774f6"
+    "quantum_cid": "3a5deb89f1f9f7da3567b53929eda1d9871853b29027e678c2e1794b67706b143878ea859ba010b653a2f4a064b1be4c4c5ef673f5cef4558b8f770fb35dc268"
 }
