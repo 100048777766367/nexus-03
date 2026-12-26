@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Whitehall",
-        "Park: Whitehall",
         "Ciocani:",
         "commune Vaslui",
         "Composed",
@@ -99,10 +97,11 @@
         "Has",
         "capa",
         "Pseudabispa:",
-        "Australian and"
+        "Australian and",
+        "Frank",
+        "Frank Verstraete"
     ],
     "edges": [
-        "Jordan, --[minneapolis:]--> Jordan neighborhood",
         "Its --[boundaries]--> are Lowry",
         "Burgstall: --[burgstall]--> German term",
         "American --[football]--> League: The",
@@ -251,6 +250,7 @@
         "The --[redshift]--> the object",
         "Kaiser --[permanente]--> Arena: Kaiser",
         "Has --[seating]--> capa",
-        "Pseudabispa: --[pseudabispa]--> Australian and"
+        "Pseudabispa: --[pseudabispa]--> Australian and",
+        "Frank --[verstraete:]--> Frank Verstraete"
     ]
 }
