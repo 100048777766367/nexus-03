@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Sherry",
-        "Sherry Rich",
-        "Castlereagh",
-        "The Castlereagh",
         "Where",
         "Arches Used",
         "Whitehall",
@@ -99,11 +95,13 @@
         "\"Funkdafied\" song",
         "0806+35:",
         "Lacertae object",
-        "the object"
+        "the object",
+        "Kaiser",
+        "Arena: Kaiser",
+        "Has",
+        "capa"
     ],
     "edges": [
-        "Ikaw --[pag-ibig:]--> Ikaw Pag-Ibig",
-        "Pomona, --[tabasco:]--> Pomona Maya",
         "Otobong --[nkanga:]--> Otobong Nkanga",
         "Jordan, --[minneapolis:]--> Jordan neighborhood",
         "Its --[boundaries]--> are Lowry",
@@ -251,6 +249,8 @@
         "The --[initiator]--> this project",
         "Funkdafied --[(song):]--> \"Funkdafied\" song",
         "0806+35: --[0806+35]--> Lacertae object",
-        "The --[redshift]--> the object"
+        "The --[redshift]--> the object",
+        "Kaiser --[permanente]--> Arena: Kaiser",
+        "Has --[seating]--> capa"
     ]
 }
