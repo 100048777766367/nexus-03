@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Concerto",
-        "Flute, Harp,",
-        "299/297c,",
-        "Wolfgang Amadeus",
         "Bethylus:",
         "genus insects",
         "Millennium",
@@ -99,11 +95,13 @@
         "Cumbres",
         "Cumbres hidalguía",
         "Norberto",
-        "Norberto Borja"
+        "Norberto Borja",
+        "Vun",
+        "Van Vun",
+        "Represented",
+        "three Summer"
     ],
     "edges": [
-        "American --[football]--> League: The",
-        "Glorioso --[retorno]--> Quem Nunca",
         "The --[album]--> was",
         "Triumph --[bandit:]--> The Triumph",
         "Originally --[designed]--> Edwar",
@@ -251,6 +249,8 @@
         "Pseudabispa: --[pseudabispa]--> Australian and",
         "Frank --[verstraete:]--> Frank Verstraete",
         "Cumbres --[hidalguía:]--> Cumbres hidalguía",
-        "Norberto --[gonzales:]--> Norberto Borja"
+        "Norberto --[gonzales:]--> Norberto Borja",
+        "Vun --[van:]--> Van Vun",
+        "Represented --[cambodia]--> three Summer"
     ]
 }
