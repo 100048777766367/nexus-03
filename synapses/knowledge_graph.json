@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Composed",
-        "villages: Ciocani,",
         "Concerto",
         "Flute, Harp,",
         "299/297c,",
@@ -99,10 +97,11 @@
         "Frank",
         "Frank Verstraete",
         "Cumbres",
-        "Cumbres hidalguía"
+        "Cumbres hidalguía",
+        "Norberto",
+        "Norberto Borja"
     ],
     "edges": [
-        "Burgstall: --[burgstall]--> German term",
         "American --[football]--> League: The",
         "Glorioso --[retorno]--> Quem Nunca",
         "The --[album]--> was",
@@ -251,6 +250,7 @@
         "Has --[seating]--> capa",
         "Pseudabispa: --[pseudabispa]--> Australian and",
         "Frank --[verstraete:]--> Frank Verstraete",
-        "Cumbres --[hidalguía:]--> Cumbres hidalguía"
+        "Cumbres --[hidalguía:]--> Cumbres hidalguía",
+        "Norberto --[gonzales:]--> Norberto Borja"
     ]
 }
