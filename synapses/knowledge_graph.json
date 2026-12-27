@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Bethylus:",
-        "genus insects",
         "Millennium",
         "Millennium Place",
         "completes Boston's",
@@ -99,10 +97,11 @@
         "Vun",
         "Van Vun",
         "Represented",
-        "three Summer"
+        "three Summer",
+        "Opaoca",
+        "The Opaoca"
     ],
     "edges": [
-        "The --[album]--> was",
         "Triumph --[bandit:]--> The Triumph",
         "Originally --[designed]--> Edwar",
         "Ángel --[piqueras:]--> Ángel Piqueras",
@@ -251,6 +250,7 @@
         "Cumbres --[hidalguía:]--> Cumbres hidalguía",
         "Norberto --[gonzales:]--> Norberto Borja",
         "Vun --[van:]--> Van Vun",
-        "Represented --[cambodia]--> three Summer"
+        "Represented --[cambodia]--> three Summer",
+        "Opaoca --[river:]--> The Opaoca"
     ]
 }
