@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "completes Boston's",
-        "Dromore",
-        "(County Clare):",
-        "Olson:",
         "Gehard Olson",
         "who served",
         "Deceptions:",
@@ -99,11 +95,13 @@
         "Opaoca",
         "The Opaoca",
         "Fub-144:",
-        "(also known"
+        "(also known",
+        "Pracuúba:",
+        "municipality located",
+        "Became",
+        "municipality"
     ],
     "edges": [
-        "Originally --[designed]--> Edwar",
-        "Ángel --[piqueras:]--> Ángel Piqueras",
         "Second --[siege]--> Badajoz (1811):",
         "The --[dower]--> House, Stoke",
         "One --[bristol's]--> more prominent",
@@ -251,6 +249,8 @@
         "Vun --[van:]--> Van Vun",
         "Represented --[cambodia]--> three Summer",
         "Opaoca --[river:]--> The Opaoca",
-        "Fub-144: --[fub-144]--> (also known"
+        "Fub-144: --[fub-144]--> (also known",
+        "Pracuúba: --[pracuúba]--> municipality located",
+        "Became --[independent]--> municipality"
     ]
 }
