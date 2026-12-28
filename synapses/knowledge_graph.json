@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Millennium",
-        "Millennium Place",
         "completes Boston's",
         "Dromore",
         "(County Clare):",
@@ -99,10 +97,11 @@
         "Represented",
         "three Summer",
         "Opaoca",
-        "The Opaoca"
+        "The Opaoca",
+        "Fub-144:",
+        "(also known"
     ],
     "edges": [
-        "Triumph --[bandit:]--> The Triumph",
         "Originally --[designed]--> Edwar",
         "Ángel --[piqueras:]--> Ángel Piqueras",
         "Second --[siege]--> Badajoz (1811):",
@@ -251,6 +250,7 @@
         "Norberto --[gonzales:]--> Norberto Borja",
         "Vun --[van:]--> Van Vun",
         "Represented --[cambodia]--> three Summer",
-        "Opaoca --[river:]--> The Opaoca"
+        "Opaoca --[river:]--> The Opaoca",
+        "Fub-144: --[fub-144]--> (also known"
     ]
 }
