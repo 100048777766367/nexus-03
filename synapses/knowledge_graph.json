@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "1990 erotic",
-        "Night",
-        "Night Adventure",
-        "Arbaaz",
         "filmography: Arbaaz",
         "Meconematinae:",
         "subfamily the",
@@ -99,11 +95,13 @@
         "municipality",
         "Vandalur:",
         "suburb the",
-        "Anna Zoological"
+        "Anna Zoological",
+        "(elton",
+        "album): Continued",
+        "Four-disc",
+        "set British"
     ],
     "edges": [
-        "One --[bristol's]--> more prominent",
-        "Viktoriya --[kravchenko:]--> Viktoriya Kravchenko",
         "Emanuel --[lovell]--> Webb: Emanuel",
         "Isle --[wight]--> Festival: The",
         "Visiline --[jepkesho:]--> Visiline Jepkesho",
@@ -251,6 +249,8 @@
         "Pracuúba: --[pracuúba]--> municipality located",
         "Became --[independent]--> municipality",
         "Vandalur: --[vandalur]--> suburb the",
-        "The --[arignar]--> Anna Zoological"
+        "The --[arignar]--> Anna Zoological",
+        "(elton --[john]--> album): Continued",
+        "Four-disc --[box]--> set British"
     ]
 }
