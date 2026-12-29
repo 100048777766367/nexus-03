@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "filmography: Arbaaz",
-        "Meconematinae:",
-        "subfamily the",
         "Gaumee",
         "\"Gaumee Salaam\"",
         "were written",
@@ -99,11 +96,12 @@
         "(elton",
         "album): Continued",
         "Four-disc",
-        "set British"
+        "set British",
+        "Eritrea–yemen",
+        "Eritrea–Yemen relations",
+        "fought"
     ],
     "edges": [
-        "Emanuel --[lovell]--> Webb: Emanuel",
-        "Isle --[wight]--> Festival: The",
         "Visiline --[jepkesho:]--> Visiline Jepkesho",
         "She --[competed]--> the marathon",
         "Al-thawriyyun --[group:]--> The Al-Thawriyyun",
@@ -251,6 +249,8 @@
         "Vandalur: --[vandalur]--> suburb the",
         "The --[arignar]--> Anna Zoological",
         "(elton --[john]--> album): Continued",
-        "Four-disc --[box]--> set British"
+        "Four-disc --[box]--> set British",
+        "Eritrea–yemen --[relations:]--> Eritrea–Yemen relations",
+        "The --[states]--> fought"
     ]
 }
