@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Gehard Olson",
-        "who served",
-        "Deceptions:",
         "1990 erotic",
         "Night",
         "Night Adventure",
@@ -99,11 +96,12 @@
         "Pracuúba:",
         "municipality located",
         "Became",
-        "municipality"
+        "municipality",
+        "Vandalur:",
+        "suburb the",
+        "Anna Zoological"
     ],
     "edges": [
-        "Second --[siege]--> Badajoz (1811):",
-        "The --[dower]--> House, Stoke",
         "One --[bristol's]--> more prominent",
         "Viktoriya --[kravchenko:]--> Viktoriya Kravchenko",
         "Emanuel --[lovell]--> Webb: Emanuel",
@@ -251,6 +249,8 @@
         "Opaoca --[river:]--> The Opaoca",
         "Fub-144: --[fub-144]--> (also known",
         "Pracuúba: --[pracuúba]--> municipality located",
-        "Became --[independent]--> municipality"
+        "Became --[independent]--> municipality",
+        "Vandalur: --[vandalur]--> suburb the",
+        "The --[arignar]--> Anna Zoological"
     ]
 }
