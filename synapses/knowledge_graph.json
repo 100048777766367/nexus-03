@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "were written",
         "East",
         "Medical Center:",
         "Jägala",
@@ -99,10 +98,10 @@
         "Eritrea–Yemen relations",
         "fought",
         "Erasmus",
-        "The Erasmus"
+        "The Erasmus",
+        "(album): The"
     ],
     "edges": [
-        "She --[competed]--> the marathon",
         "Al-thawriyyun --[group:]--> The Al-Thawriyyun",
         "Prioritet --[serneke]--> Arena: Prioritet",
         "Jeddah --[formula]--> round: The",
@@ -251,6 +250,7 @@
         "Four-disc --[box]--> set British",
         "Eritrea–yemen --[relations:]--> Eritrea–Yemen relations",
         "The --[states]--> fought",
-        "Erasmus --[sophia:]--> The Erasmus"
+        "Erasmus --[sophia:]--> The Erasmus",
+        "The --[beautiful]--> (album): The"
     ]
 }

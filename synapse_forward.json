@@ -3,39 +3,39 @@
     "node_dna": {
         "identity": "100048777766367/nexus-03",
         "generation": "F3_AUTOGENIC_NEURO_SYMBOLIC_NEXUS",
-        "generation_epoch": 261,
+        "generation_epoch": 262,
         "architecture": "Nexus03_Autogenic_Microkernel",
         "knowledge_graph": "Entities:100, Edges:150",
-        "prev_cid": "5c53ad6aecb62ca5a01d8fc084f924f60920bf5dcdd337001e0adf18490dcf5270c1b3e7180813b41ce92b3005b88f942c369c871906ac6ae22102c951e162d2"
+        "prev_cid": "cda5f57972c0d41326492cb2478fbee2caecc6dd856b1b9fe182b0f86a2d55bfc4c8d597250f73bfe3da9bd6ed2d4b0b56b2973d072088ef28b3262bd974cccd"
     },
-    "generation_epoch": 261,
-    "timestamp": 1798613741,
-    "decision": 0.5835,
+    "generation_epoch": 262,
+    "timestamp": 1798647585,
+    "decision": 0.5655,
     "command_pulse": [
-        0.5835,
-        0.4165
+        0.5655,
+        0.4345
     ],
     "features": [
-        0.5835,
-        0.4165
+        0.5655,
+        0.4345
     ],
     "directed_commands": {
         "retina": {
             "action": "adjust_focus",
-            "sensitivity": 0.8753,
+            "sensitivity": 0.8482,
             "attention_gate": "high"
         },
         "motor": {
             "action": "contract_or_relax",
             "torque_pulse": [
-                0.5835,
-                0.4165
+                0.5655,
+                0.4345
             ],
-            "intensity": 0.167
+            "intensity": 0.131
         },
         "monad": {
             "action": "dialectical_synthesis",
-            "bias_shift": 0.0835
+            "bias_shift": 0.0655
         }
     },
     "gossip_network": [
@@ -54,5 +54,5 @@
         "100048777766367/motor",
         "100048777766367/genome"
     ],
-    "quantum_cid": "cda5f57972c0d41326492cb2478fbee2caecc6dd856b1b9fe182b0f86a2d55bfc4c8d597250f73bfe3da9bd6ed2d4b0b56b2973d072088ef28b3262bd974cccd"
+    "quantum_cid": "21d5f95399a90fe3a14bed2a2bdf4b0eeeb6b4355658b5aa4c6a15d68b100b46060270ac6da54f2c48b4859f1ec2ec9da4b4366ebe56999180a852458ca251c0"
 }
