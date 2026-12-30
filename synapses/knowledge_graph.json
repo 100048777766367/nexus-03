@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Gaumee",
-        "\"Gaumee Salaam\"",
         "were written",
         "East",
         "Medical Center:",
@@ -99,10 +97,11 @@
         "set British",
         "Eritrea–yemen",
         "Eritrea–Yemen relations",
-        "fought"
+        "fought",
+        "Erasmus",
+        "The Erasmus"
     ],
     "edges": [
-        "Visiline --[jepkesho:]--> Visiline Jepkesho",
         "She --[competed]--> the marathon",
         "Al-thawriyyun --[group:]--> The Al-Thawriyyun",
         "Prioritet --[serneke]--> Arena: Prioritet",
@@ -251,6 +250,7 @@
         "(elton --[john]--> album): Continued",
         "Four-disc --[box]--> set British",
         "Eritrea–yemen --[relations:]--> Eritrea–Yemen relations",
-        "The --[states]--> fought"
+        "The --[states]--> fought",
+        "Erasmus --[sophia:]--> The Erasmus"
     ]
 }
