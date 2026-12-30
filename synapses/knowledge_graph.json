@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "East",
-        "Medical Center:",
         "Jägala",
         "Jägala Airfield",
         "Playa",
@@ -99,10 +97,11 @@
         "fought",
         "Erasmus",
         "The Erasmus",
-        "(album): The"
+        "(album): The",
+        "Allocasuarina",
+        "Allocasuarina paludosa,"
     ],
     "edges": [
-        "Al-thawriyyun --[group:]--> The Al-Thawriyyun",
         "Prioritet --[serneke]--> Arena: Prioritet",
         "Jeddah --[formula]--> round: The",
         "Viviane --[reding:]--> Viviane Reding",
@@ -251,6 +250,7 @@
         "Eritrea–yemen --[relations:]--> Eritrea–Yemen relations",
         "The --[states]--> fought",
         "Erasmus --[sophia:]--> The Erasmus",
-        "The --[beautiful]--> (album): The"
+        "The --[beautiful]--> (album): The",
+        "Allocasuarina --[paludosa:]--> Allocasuarina paludosa,"
     ]
 }
