@@ -1,6 +1,5 @@
 {
     "nodes": [
-        "Playa Made",
         "Was",
         "February 18,",
         "The",
@@ -99,10 +98,10 @@
         "Allocasuarina paludosa,",
         "Baviácora",
         "Baviácora municipality",
-        "census reported"
+        "census reported",
+        "Carvers: The"
     ],
     "edges": [
-        "Viviane --[reding:]--> Viviane Reding",
         "Janney --[furnace]--> Park: Eli",
         "Sensorimotor --[(album):]--> Sensorimotor studio",
         "Rowan --[chicago]--> was American",
@@ -251,6 +250,7 @@
         "The --[beautiful]--> (album): The",
         "Allocasuarina --[paludosa:]--> Allocasuarina paludosa,",
         "Baviácora --[municipality:]--> Baviácora municipality",
-        "The --[2020]--> census reported"
+        "The --[2020]--> census reported",
+        "The --[stone]--> Carvers: The"
     ]
 }
