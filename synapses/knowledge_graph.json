@@ -1,8 +1,5 @@
 {
     "nodes": [
-        "Jägala",
-        "Jägala Airfield",
-        "Playa",
         "Playa Made",
         "Was",
         "February 18,",
@@ -99,11 +96,12 @@
         "The Erasmus",
         "(album): The",
         "Allocasuarina",
-        "Allocasuarina paludosa,"
+        "Allocasuarina paludosa,",
+        "Baviácora",
+        "Baviácora municipality",
+        "census reported"
     ],
     "edges": [
-        "Prioritet --[serneke]--> Arena: Prioritet",
-        "Jeddah --[formula]--> round: The",
         "Viviane --[reding:]--> Viviane Reding",
         "Janney --[furnace]--> Park: Eli",
         "Sensorimotor --[(album):]--> Sensorimotor studio",
@@ -251,6 +249,8 @@
         "The --[states]--> fought",
         "Erasmus --[sophia:]--> The Erasmus",
         "The --[beautiful]--> (album): The",
-        "Allocasuarina --[paludosa:]--> Allocasuarina paludosa,"
+        "Allocasuarina --[paludosa:]--> Allocasuarina paludosa,",
+        "Baviácora --[municipality:]--> Baviácora municipality",
+        "The --[2020]--> census reported"
     ]
 }
