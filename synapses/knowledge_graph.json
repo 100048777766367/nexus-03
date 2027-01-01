@@ -1,11 +1,5 @@
 {
     "nodes": [
-        "Alfredo",
-        "Rojo: Alfredo",
-        "Dave",
-        "David",
-        "Duff",
-        "Australian rules",
         "Roundhead",
         "Roundhead Studios",
         "Downtown",
@@ -99,12 +93,15 @@
         "Boadilla",
         "Boadilla Rioseco",
         "According",
-        "200"
+        "200",
+        "Kelp:",
+        "are large",
+        "There",
+        "about genera",
+        "Despite",
+        "appe"
     ],
     "edges": [
-        "Representative --[from]--> Illinois from",
-        "Acapulco --[gold]--> (clothing brand):",
-        "Tombac: --[tombac,]--> also spelled",
         "Historical --[descriptions]--> generally treat",
         "Descent --[(2017]--> film): Descent",
         "Descent --[addresses]--> issues relating",
@@ -251,6 +248,9 @@
         "The --[stone]--> Carvers: The",
         "Vasil --[mzhavanadze:]--> Vasil Pavlovich",
         "Boadilla --[rioseco:]--> Boadilla Rioseco",
-        "According --[the]--> 200"
+        "According --[the]--> 200",
+        "Kelp: --[kelps]--> are large",
+        "There --[are]--> about genera",
+        "Despite --[its]--> appe"
     ]
 }
