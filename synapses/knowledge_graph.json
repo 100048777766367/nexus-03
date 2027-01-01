@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Was",
-        "February 18,",
         "The",
         "(book): The",
         "Cream",
@@ -99,10 +97,11 @@
         "Baviácora",
         "Baviácora municipality",
         "census reported",
-        "Carvers: The"
+        "Carvers: The",
+        "Vasil",
+        "Vasil Pavlovich"
     ],
     "edges": [
-        "Janney --[furnace]--> Park: Eli",
         "Sensorimotor --[(album):]--> Sensorimotor studio",
         "Rowan --[chicago]--> was American",
         "Representative --[from]--> Illinois from",
@@ -251,6 +250,7 @@
         "Allocasuarina --[paludosa:]--> Allocasuarina paludosa,",
         "Baviácora --[municipality:]--> Baviácora municipality",
         "The --[2020]--> census reported",
-        "The --[stone]--> Carvers: The"
+        "The --[stone]--> Carvers: The",
+        "Vasil --[mzhavanadze:]--> Vasil Pavlovich"
     ]
 }
