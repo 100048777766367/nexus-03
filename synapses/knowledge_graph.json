@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "The",
-        "(book): The",
-        "Cream",
-        "soup: Cream",
         "Alfredo",
         "Rojo: Alfredo",
         "Dave",
@@ -99,11 +95,13 @@
         "census reported",
         "Carvers: The",
         "Vasil",
-        "Vasil Pavlovich"
+        "Vasil Pavlovich",
+        "Boadilla",
+        "Boadilla Rioseco",
+        "According",
+        "200"
     ],
     "edges": [
-        "Sensorimotor --[(album):]--> Sensorimotor studio",
-        "Rowan --[chicago]--> was American",
         "Representative --[from]--> Illinois from",
         "Acapulco --[gold]--> (clothing brand):",
         "Tombac: --[tombac,]--> also spelled",
@@ -251,6 +249,8 @@
         "Baviácora --[municipality:]--> Baviácora municipality",
         "The --[2020]--> census reported",
         "The --[stone]--> Carvers: The",
-        "Vasil --[mzhavanadze:]--> Vasil Pavlovich"
+        "Vasil --[mzhavanadze:]--> Vasil Pavlovich",
+        "Boadilla --[rioseco:]--> Boadilla Rioseco",
+        "According --[the]--> 200"
     ]
 }
