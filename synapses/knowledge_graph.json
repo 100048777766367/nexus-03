@@ -1,9 +1,5 @@
 {
     "nodes": [
-        "Downtown",
-        "Transit Tunnel:",
-        "Turning",
-        "Girls: Turning",
         "Marlens:",
         "was commune",
         "Nobel",
@@ -99,11 +95,13 @@
         "Despite",
         "appe",
         "Astralium",
-        "Astralium confragosum"
+        "Astralium confragosum",
+        "Antirrhinum",
+        "Antirrhinum tortuosum",
+        "Herbaceous,",
+        "plant found"
     ],
     "edges": [
-        "Descent --[(2017]--> film): Descent",
-        "Descent --[addresses]--> issues relating",
         "Marsilea --[minuta:]--> Marsilea minuta,",
         "Plumas --[lake,]--> California: Plumas",
         "Neville --[isdell:]--> Edward Neville",
@@ -251,6 +249,8 @@
         "Kelp: --[kelps]--> are large",
         "There --[are]--> about genera",
         "Despite --[its]--> appe",
-        "Astralium --[confragosum:]--> Astralium confragosum"
+        "Astralium --[confragosum:]--> Astralium confragosum",
+        "Antirrhinum --[tortuosum:]--> Antirrhinum tortuosum",
+        "Herbaceous, --[perennial]--> plant found"
     ]
 }
