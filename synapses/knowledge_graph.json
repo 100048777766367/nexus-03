@@ -1,7 +1,5 @@
 {
     "nodes": [
-        "Roundhead",
-        "Roundhead Studios",
         "Downtown",
         "Transit Tunnel:",
         "Turning",
@@ -99,10 +97,11 @@
         "There",
         "about genera",
         "Despite",
-        "appe"
+        "appe",
+        "Astralium",
+        "Astralium confragosum"
     ],
     "edges": [
-        "Historical --[descriptions]--> generally treat",
         "Descent --[(2017]--> film): Descent",
         "Descent --[addresses]--> issues relating",
         "Marsilea --[minuta:]--> Marsilea minuta,",
@@ -251,6 +250,7 @@
         "According --[the]--> 200",
         "Kelp: --[kelps]--> are large",
         "There --[are]--> about genera",
-        "Despite --[its]--> appe"
+        "Despite --[its]--> appe",
+        "Astralium --[confragosum:]--> Astralium confragosum"
     ]
 }
